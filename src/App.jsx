@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'framer-motion';
-import { ArrowUpRight, Github, Linkedin, Mail, Menu, MousePointer2, X } from 'lucide-react';
+import { ArrowUpRight, Mail, Menu, MousePointer2, X } from 'lucide-react';
 import { navLinks, projects, skills, socials } from './data';
 
 const particlePositions = [
@@ -468,10 +468,10 @@ function Footer() {
   return (
     <footer className="mx-auto flex max-w-7xl flex-col gap-5 px-5 pb-8 text-sm text-white/40 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-12">
       <p>Built with React, Vite, Tailwind CSS, and Framer Motion.</p>
-      <div className="flex gap-4">
-        <Github size={18} />
-        <Linkedin size={18} />
-        <Mail size={18} />
+      <div className="flex gap-4 uppercase tracking-[0.24em]">
+        <span>GitHub</span>
+        <span>LinkedIn</span>
+        <span>Email</span>
       </div>
     </footer>
   );
